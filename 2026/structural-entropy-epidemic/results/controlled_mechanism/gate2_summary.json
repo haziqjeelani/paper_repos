@@ -1,0 +1,121 @@
+{
+  "primary": {
+    "m": 64,
+    "p": 0.5,
+    "beta": 0.5,
+    "gamma": 1,
+    "n": 16384,
+    "cross_mean": 0.748291015625,
+    "internal_mean": 0.874542236328125,
+    "delta": 0.126251220703125,
+    "mc_se": 0.0017031399380716197,
+    "limit": 0.125,
+    "finite_error_bound": 0.0005143471269268352,
+    "lower99": 0.10254142180648208,
+    "theoretical_lower": 0.12448565287307317,
+    "pass": true
+  },
+  "validation": [
+    {
+      "engine": "batched",
+      "p": 0.25,
+      "arm": "cross",
+      "exact": 0.29096937365829945,
+      "estimate": 0.29329681396484375,
+      "simultaneous_radius": 0.01541185086168794
+    },
+    {
+      "engine": "batched",
+      "p": 0.25,
+      "arm": "internal",
+      "exact": 0.3013566695153713,
+      "estimate": 0.30336761474609375,
+      "simultaneous_radius": 0.01541185086168794
+    },
+    {
+      "engine": "original",
+      "p": 0.25,
+      "arm": "cross",
+      "exact": 0.29096937365829945,
+      "estimate": 0.292205810546875,
+      "simultaneous_radius": 0.03082370172337588
+    },
+    {
+      "engine": "original",
+      "p": 0.25,
+      "arm": "internal",
+      "exact": 0.3013566695153713,
+      "estimate": 0.30242919921875,
+      "simultaneous_radius": 0.03082370172337588
+    },
+    {
+      "engine": "batched",
+      "p": 0.5,
+      "arm": "cross",
+      "exact": 0.5712890625,
+      "estimate": 0.5707550048828125,
+      "simultaneous_radius": 0.01541185086168794
+    },
+    {
+      "engine": "batched",
+      "p": 0.5,
+      "arm": "internal",
+      "exact": 0.639068603515625,
+      "estimate": 0.6371688842773438,
+      "simultaneous_radius": 0.01541185086168794
+    },
+    {
+      "engine": "original",
+      "p": 0.5,
+      "arm": "cross",
+      "exact": 0.5712890625,
+      "estimate": 0.5704345703125,
+      "simultaneous_radius": 0.03082370172337588
+    },
+    {
+      "engine": "original",
+      "p": 0.5,
+      "arm": "internal",
+      "exact": 0.639068603515625,
+      "estimate": 0.63397216796875,
+      "simultaneous_radius": 0.03082370172337588
+    },
+    {
+      "engine": "batched",
+      "p": 0.75,
+      "arm": "cross",
+      "exact": 0.8427522983402014,
+      "estimate": 0.8446578979492188,
+      "simultaneous_radius": 0.01541185086168794
+    },
+    {
+      "engine": "batched",
+      "p": 0.75,
+      "arm": "internal",
+      "exact": 0.9300286807119846,
+      "estimate": 0.9294662475585938,
+      "simultaneous_radius": 0.01541185086168794
+    },
+    {
+      "engine": "original",
+      "p": 0.75,
+      "arm": "cross",
+      "exact": 0.8427522983402014,
+      "estimate": 0.8460693359375,
+      "simultaneous_radius": 0.03082370172337588
+    },
+    {
+      "engine": "original",
+      "p": 0.75,
+      "arm": "internal",
+      "exact": 0.9300286807119846,
+      "estimate": 0.9317626953125,
+      "simultaneous_radius": 0.03082370172337588
+    }
+  ],
+  "gate2_technical_pass": true,
+  "scope": "Objective ambiguity for this construction; not an impossibility result for topology-aware tie resolution.",
+  "protocol_sha256": "06fd8d8e5ea9834c6676ed57941047ad6483a0a11e22637807a4c69656a374c8",
+  "source_sha256": "5cf61e2e1e8948c5128b95ec983a900c82e1b2c42da9cfe6f62a1cebd4891471",
+  "runtime_seconds": 2.8795628547668457
+}
