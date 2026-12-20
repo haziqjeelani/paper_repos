@@ -1,0 +1,64 @@
+{
+  "benchmark": "mcu_compiler_and_numerical_hygiene",
+  "wdouble_promotion_gate": {
+    "binary_literal_1_0_plus_x_rejected": true,
+    "func_arg_sqrt_fabs_rejected": false,
+    "clean_fp32_rejected": false
+  },
+  "host_clean_o_undef_symbols": [],
+  "accidental_fp64_m33": {
+    "text_bytes": 100,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "undef_symbols": [
+      "__aeabi_d2f",
+      "__aeabi_dadd",
+      "__aeabi_f2d",
+      "log",
+      "sqrt"
+    ],
+    "soft_fp64_symbols": [
+      "__aeabi_d2f",
+      "__aeabi_dadd",
+      "__aeabi_f2d"
+    ]
+  },
+  "zero_libm_fp32_m33": {
+    "text_bytes": 316,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "undef_symbols": [],
+    "soft_fp64_symbols": []
+  },
+  "stateful_91win_glitch_tests": {
+    "single_nan": {
+      "unguarded_non_finite_windows_of_91": 40,
+      "clamped_non_finite_windows_of_91": 0,
+      "clamped_iir_state_y1_mse": {
+        "w51_fault": 0.0013467,
+        "w52_plus1": 1.3172e-05,
+        "w53_plus2": 1.5521e-08,
+        "w55_plus4": 1.4855e-14,
+        "w60_plus9": 0.0,
+        "first_window_y1_mse_below_1e-4": 52
+      }
+    },
+    "single_1e30": {
+      "unguarded_non_finite_windows_of_91": 40,
+      "clamped_non_finite_windows_of_91": 0,
+      "clamped_iir_state_y1_mse": {
+        "w51_fault": 162850.0,
+        "w52_plus1": 1592.9,
+        "w53_plus2": 1.878,
+        "w55_plus4": 2.6107e-06,
+        "w60_plus9": 0.0,
+        "first_window_y1_mse_below_1e-4": 55
+      }
+    },
+    "repeated_mixed": {
+      "unguarded_non_finite_windows_of_91": 40,
+      "clamped_non_finite_windows_of_91": 0
+    }
+  },
+  "elapsed_s": 0.1
+}
